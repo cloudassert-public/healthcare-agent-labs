@@ -1,0 +1,85 @@
+{
+  "note": "Synthetic teaching data. Fictional patients only. Not for clinical use.",
+  "documents": [
+    {
+      "id": "POL-FU",
+      "version": "3.2",
+      "set": "policy",
+      "lang": "en",
+      "status": "approved",
+      "effective": "2026-04-01",
+      "title": "Outpatient follow-up policy (fictional hospital policy)",
+      "passages": [
+        {
+          "id": "4",
+          "text": "Recorded laboratory results are reviewed with the patient at the next scheduled visit."
+        },
+        {
+          "id": "6",
+          "text": "Staff-facing summaries must cite the source record for every reported value."
+        }
+      ]
+    },
+    {
+      "id": "LAB-HB",
+      "version": "2.0",
+      "set": "policy",
+      "lang": "en",
+      "status": "approved",
+      "effective": "2026-01-10",
+      "title": "Laboratory handbook (fictional)",
+      "passages": [
+        {
+          "id": "2",
+          "text": "HbA1c is reported as a percentage and identified with LOINC code 4548-4."
+        }
+      ]
+    },
+    {
+      "id": "DE-07",
+      "version": "1.4",
+      "set": "discharge-education",
+      "lang": "en",
+      "status": "approved",
+      "effective": "2026-09-15",
+      "title": "Discharge education template — general ward (English)",
+      "passages": [
+        {
+          "id": "DE-07.1",
+          "text": "Take your medicines as advised by your doctor."
+        },
+        {
+          "id": "DE-07.2",
+          "text": "Your next hospital visit is on {date} at {time}."
+        },
+        {
+          "id": "DE-07.3",
+          "text": "If you have any doubts, contact the hospital."
+        }
+      ]
+    },
+    {
+      "id": "DE-07-ta",
+      "version": "1.4",
+      "set": "discharge-education",
+      "lang": "ta",
+      "status": "approved",
+      "effective": "2026-09-15",
+      "title": "Discharge education template — general ward (Tamil)",
+      "passages": [
+        {
+          "id": "DE-07.1",
+          "text": "மருத்துவர் கூறியபடி மருந்துகளை எடுத்துக்கொள்ளுங்கள்."
+        },
+        {
+          "id": "DE-07.2",
+          "text": "உங்கள் அடுத்த மருத்துவமனை வருகை: {date}, {time} மணி."
+        },
+        {
+          "id": "DE-07.3",
+          "text": "ஏதேனும் சந்தேகம் இருந்தால் மருத்துவமனையைத் தொடர்பு கொள்ளுங்கள்."
+        }
+      ]
+    }
+  ]
+}

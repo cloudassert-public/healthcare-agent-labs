@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The ASP.NET Core shared framework is all we need: no NuGet packages. -->
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <!-- The Web SDK adds these implicit usings; with the plain SDK we list them ourselves. -->
+  <ItemGroup>
+    <Using Include="System.Net.Http" />
+    <Using Include="Microsoft.AspNetCore.Builder" />
+    <Using Include="Microsoft.AspNetCore.Http" />
+    <Using Include="Microsoft.Extensions.DependencyInjection" />
+    <Using Include="Microsoft.Extensions.Logging" />
+  </ItemGroup>
+
+  <!-- The shared synthetic data is compiled into the assembly, so there are no file paths at run time. -->
+  <ItemGroup>
+    <EmbeddedResource Include="../../fixtures/records.json" LogicalName="fixtures/records.json" Link="fixtures/records.json" />
+    <EmbeddedResource Include="../../fixtures/knowledge.json" LogicalName="fixtures/knowledge.json" Link="fixtures/knowledge.json" />
+    <EmbeddedResource Include="../../fixtures/translations.json" LogicalName="fixtures/translations.json" Link="fixtures/translations.json" />
+    <EmbeddedResource Include="../../fixtures/access.json" LogicalName="fixtures/access.json" Link="fixtures/access.json" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,11 @@
+{
+  "note": "Synthetic teaching data. Fictional patients only. Not for clinical use. A fixed phrase table stands in for a translation service.",
+  "pairs": {
+    "ta>en": {
+      "நோயாளிக்கு 3 நாட்களாக காய்ச்சல் இருந்தது.": "The patient had fever for 3 days.",
+      "பாராசிட்டமால் 500 mg மாத்திரை கொடுக்கப்பட்டது.": "Paracetamol 500 mg tablet was given.",
+      "2026-11-28 அன்று இரத்தப் பரிசோதனை செய்யப்பட்டது.": "A blood test was done on 2026-11-28.",
+      "மேல் சிகிச்சைக்காக மருத்துவமனைக்கு அனுப்பப்பட்டார்.": "Referred to the hospital for further treatment."
+    }
+  }
+}

@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Shared plumbing for the labs: settings, console UI, system clients, tools, policy gate, verifier.
+       Target framework, nullable and implicit usings come from ../Directory.Build.props. -->
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.AI" Version="11.1.0" />
+    <PackageReference Include="Microsoft.Extensions.AI.OpenAI" Version="11.1.0" />
+    <PackageReference Include="OpenAI" Version="2.15.0" />
+    <PackageReference Include="Spectre.Console" Version="0.57.2" />
+    <PackageReference Include="Spectre.Console.Json" Version="0.57.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Brings the fake systems, the scripted model and ASP.NET Core along, so a lab can embed them. -->
+    <ProjectReference Include="..\FakeHealthApis.Core\FakeHealthApis.Core.csproj" />
+  </ItemGroup>
+
+</Project>

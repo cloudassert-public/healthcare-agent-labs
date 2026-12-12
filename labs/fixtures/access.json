@@ -1,0 +1,35 @@
+{
+  "note": "Synthetic teaching data. Fictional patients only. Not for clinical use.",
+  "clinicians": [
+    {
+      "id": "clinician-demo-01",
+      "display": "Demo clinician (fictional)",
+      "role": "physician",
+      "care_team": [
+        "demo-p001",
+        "demo-p003"
+      ]
+    }
+  ],
+  "consents": [
+    {
+      "id": "CONSENT-DEMO-001",
+      "patient": "demo-p001",
+      "status": "active",
+      "expires": "2027-12-31",
+      "purposes": [
+        "pre_visit_review"
+      ]
+    },
+    {
+      "id": "CONSENT-DEMO-003",
+      "patient": "demo-p003",
+      "status": "active",
+      "expires": "2027-12-31",
+      "purposes": [
+        "pre_visit_review",
+        "discharge_education"
+      ]
+    }
+  ]
+}
